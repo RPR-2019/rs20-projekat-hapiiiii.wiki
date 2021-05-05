@@ -1,0 +1,26 @@
+Moja aplikacija koju cu napravit je APOTEKA. Ta aplikacija ce olaksati rad izmedu radnika u apoteci i kupaca. 
+Aplikacija APOTEKA ce raditi sljedece stvari: 
+
+kasa:
+ -glavna stranica
+ -racun za placanje
+ -brisanje/dodavanje racuna
+ -jos neke funkcije
+lijek:
+ -lijekovi koje su trenutno na stanju i koji su se narucili (nisu trenutno na stanju) .
+ -dodavanje/brisanje lijekova. 
+ -dvije vrste lijekova (sa receptom i bez recepta)
+ -jos neke funkcije
+skladiste:
+ -sve ljekove koje imamo na stanju
+ -mijenanje(dodavanje/brisanje)
+ -jos neke funkcije
+klijenti: 
+ -unosenje podataka o klijentu
+ -mijenanje(dodavanje/brisanje)
+ -jos neke funkcije (npr popusti za redovne klijente)
+zahtjevi za obradu:
+ -sve zahtjeve sto su trenutno(lijekovi koje kupac trenutno uzima)
+ -jos neke funkcije
+
+
